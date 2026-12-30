@@ -444,6 +444,21 @@
   <script>
     let STATE = { items: [], sources: [], meta: {} };
     let activeCat = "all";
+    let IS_STATIC_CLOUD = false;
+    const LOCAL_SAVED_KEY = "topic_radar_saved_ids_v1";
+
+    function getLocalSavedSet() {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(LOCAL_SAVED_KEY) || "[]"));
+      } catch {
+        return new Set();
+      }
+    }
+    function setLocalSavedSet(set) {
+      try {
+        localStorage.setItem(LOCAL_SAVED_KEY, JSON.stringify(Array.from(set)));
+      } catch {}
+    }
 
     function showToast(msg) {
       const t = document.getElementById("toast");
@@ -561,8 +576,36 @@
     }
 
     async function loadState() {
-      const r = await fetch("/api/state");
-      STATE = await r.json();
+      try {
+        const r = await fetch("/api/state");
+        if (!r.ok) throw new Error("no local api");
+        const ct = r.headers.get("content-type") || "";
+        if (!ct.includes("application/json")) throw new Error("not json");
+        STATE = await r.json();
+        IS_STATIC_CLOUD = false;
+      } catch {
+        IS_STATIC_CLOUD = true;
+        const bust = `?t=${Date.now()}`;
+        const [itemsRes, metaRes, sourcesRes] = await Promise.all([
+          fetch(`./data/items.json${bust}`),
+          fetch(`./data/meta.json${bust}`).catch(() => null),
+          fetch(`./data/sources.json${bust}`).catch(() => null),
+        ]);
+        const items = itemsRes && itemsRes.ok ? await itemsRes.json() : [];
+        const meta = metaRes && metaRes.ok ? await metaRes.json() : {};
+        const sources = sourcesRes && sourcesRes.ok ? await sourcesRes.json() : [];
+        const savedSet = getLocalSavedSet();
+        for (const it of items) {
+          if (savedSet.has(it.id)) it.saved = true;
+        }
+        STATE = { items, meta, sources };
+
+        // Adapt header buttons for static cloud website mode
+        const srcBtn = document.getElementById("btn-sources");
+        if (srcBtn) srcBtn.style.display = "none";
+        const fetchBtn = document.getElementById("btn-fetch");
+        if (fetchBtn) fetchBtn.textContent = "刷新云端数据";
+      }
       populateDates();
       updateStatusLine();
       renderFeed();
@@ -584,6 +627,19 @@
     document.getElementById("btn-fetch").addEventListener("click", async (e) => {
       const btn = e.currentTarget;
       btn.disabled = true;
+      if (IS_STATIC_CLOUD) {
+        btn.textContent = "正在刷新...";
+        try {
+          await loadState();
+          showToast("已同步云端最新选题数据");
+        } catch {
+          showToast("刷新失败，请检查网络");
+        } finally {
+          btn.disabled = false;
+          btn.textContent = "刷新云端数据";
+        }
+        return;
+      }
       btn.textContent = "正在全网抓取...";
       try {
         const r = await fetch("/api/fetch", { method: "POST" });
@@ -605,11 +661,18 @@
         const item = STATE.items.find((i) => i.id === id);
         if (!item) return;
         const nextSaved = !item.saved;
-        await fetch("/api/bookmark", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ id, saved: nextSaved }),
-        });
+        if (IS_STATIC_CLOUD) {
+          const savedSet = getLocalSavedSet();
+          if (nextSaved) savedSet.add(id);
+          else savedSet.delete(id);
+          setLocalSavedSet(savedSet);
+        } else {
+          await fetch("/api/bookmark", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ id, saved: nextSaved }),
+          });
+        }
         item.saved = nextSaved;
         renderFeed();
         showToast(nextSaved ? "已加入「我的选题池」" : "已从选题池移除");
