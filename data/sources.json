@@ -1,0 +1,98 @@
+[
+  {
+    "id": "arxiv-ai",
+    "name": "arXiv AI 前沿论文",
+    "category": "ai",
+    "type": "rss",
+    "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=18",
+    "enabled": true
+  },
+  {
+    "id": "mit-ai",
+    "name": "MIT Technology Review",
+    "category": "ai",
+    "type": "rss",
+    "url": "https://www.technologyreview.com/feed/",
+    "enabled": true
+  },
+  {
+    "id": "tc-ai",
+    "name": "TechCrunch AI",
+    "category": "ai",
+    "type": "rss",
+    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "enabled": true
+  },
+  {
+    "id": "nature",
+    "name": "Nature 自然期刊",
+    "category": "bio",
+    "type": "rss",
+    "url": "https://www.nature.com/nature.rss",
+    "enabled": true
+  },
+  {
+    "id": "quanta",
+    "name": "Quanta 量子杂志",
+    "category": "bio",
+    "type": "rss",
+    "url": "https://api.quantamagazine.org/feed/",
+    "enabled": true
+  },
+  {
+    "id": "sd-bio",
+    "name": "ScienceDaily 生物与基因",
+    "category": "bio",
+    "type": "rss",
+    "url": "https://www.sciencedaily.com/rss/plants_animals/genetics.xml",
+    "enabled": true
+  },
+  {
+    "id": "statnews",
+    "name": "STAT News 顶级医药",
+    "category": "med",
+    "type": "rss",
+    "url": "https://www.statnews.com/feed/",
+    "enabled": true
+  },
+  {
+    "id": "sd-med",
+    "name": "ScienceDaily 医学突破",
+    "category": "med",
+    "type": "rss",
+    "url": "https://www.sciencedaily.com/rss/health_medicine.xml",
+    "enabled": true
+  },
+  {
+    "id": "mit-health",
+    "name": "MIT 生命科学与健康",
+    "category": "med",
+    "type": "rss",
+    "url": "https://news.mit.edu/topic/mithealth-rss.xml",
+    "enabled": true
+  },
+  {
+    "id": "ieee",
+    "name": "IEEE Spectrum 硬核工程",
+    "category": "frontier",
+    "type": "rss",
+    "url": "https://spectrum.ieee.org/feeds/feed.rss",
+    "enabled": true
+  },
+  {
+    "id": "ars-sci",
+    "name": "Ars Technica 科学前沿",
+    "category": "frontier",
+    "type": "rss",
+    "url": "https://feeds.arstechnica.com/arstechnica/science",
+    "enabled": true
+  },
+  {
+    "id": "sd-tech",
+    "name": "ScienceDaily 前沿科技",
+    "category": "frontier",
+    "type": "rss",
+    "url": "https://www.sciencedaily.com/rss/top/technology.xml",
+    "enabled": true
+  }
+]
