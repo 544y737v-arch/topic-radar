@@ -509,8 +509,23 @@
         return true;
       });
 
-      // Default sort: highest editorial topic potential first, then newest
-      list.sort((a, b) => (Number(b.rating || 0) - Number(a.rating || 0)) || (Date.parse(b.publishedAt) - Date.parse(a.publishedAt)));
+      const getBjDay = (iso) => iso ? new Date(Date.parse(iso) + 8 * 3600 * 1000).toISOString().slice(0, 10) : "";
+
+      // Default sort: newest fetched day first (so today's freshly synced picks ALWAYS sit at the very top!),
+      // then newest publish date, then highest rating within the same day
+      list.sort((a, b) => {
+        const fa = getBjDay(a.fetchedAt).localeCompare(getBjDay(b.fetchedAt));
+        if (fa !== 0) return -fa;
+        const da = (a.dateKey || "").localeCompare(b.dateKey || "");
+        if (da !== 0) return -da;
+        const ra = Number(b.rating || 0) - Number(a.rating || 0);
+        if (ra !== 0) return ra;
+        return Date.parse(b.publishedAt) - Date.parse(a.publishedAt);
+      });
+
+      const latestFetchDay = (STATE.meta?.lastFetchAt)
+        ? new Date(Date.parse(STATE.meta.lastFetchAt) + 8 * 3600 * 1000).toISOString().slice(0, 10)
+        : "";
 
       const CAT_LABEL = { ai: "AI 前沿", bio: "生物与基因", med: "医学突破", frontier: "硬核科技" };
       const container = document.getElementById("feed-list");
@@ -523,10 +538,13 @@
         const displayTitle = it.titleZh || it.title;
         const displaySum = it.summaryZh || it.summary || "";
         const stars = it.rating ? ` · 选题潜力 ${"★".repeat(Math.min(5, it.rating))}` : "";
+        const fetchBjDay = it.fetchedAt ? new Date(Date.parse(it.fetchedAt) + 8 * 3600 * 1000).toISOString().slice(0, 10) : "";
+        const isFreshToday = latestFetchDay && fetchBjDay === latestFetchDay;
         return `
           <article class="feed-row">
             <div>
               <div class="item-meta">
+                ${isFreshToday ? `<span style="background:#EFF6FF;color:#1D4ED8;padding:1px 7px;border-radius:4px;font-weight:700;">今日新入库</span>` : ""}
                 <span class="meta-source">${esc(it.sourceName)}</span>
                 <span>${CAT_LABEL[it.category] || "前沿"} · ${fmtTime(it.publishedAt)}</span>
                 ${stars ? `<span class="meta-cold">${stars.slice(3)}</span>` : ""}

@@ -1,6 +1,7 @@
 import http from "node:http";
 import fs from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 import { execFile } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
@@ -98,10 +99,12 @@ function parseRssOrAtom(xml, source) {
 
     const pubRaw = getTag("pubDate") || getTag("updated") || getTag("published") || getTag("dc:date");
     const ts = pubRaw ? Date.parse(pubRaw) : Date.now();
-    const publishedAt = Number.isFinite(ts) ? new Date(ts).toISOString() : new Date().toISOString();
+    const validTs = Number.isFinite(ts) ? ts : Date.now();
+    const publishedAt = new Date(validTs).toISOString();
+    const bjDateKey = new Date(validTs + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
     items.push({
-      id: Buffer.from(link).toString("base64url").slice(0, 24),
+      id: crypto.createHash("sha256").update(link).digest("base64url").slice(0, 16),
       title,
       url: link,
       summary,
@@ -109,7 +112,7 @@ function parseRssOrAtom(xml, source) {
       sourceName: source.name,
       category: source.category,
       publishedAt,
-      dateKey: publishedAt.slice(0, 10),
+      dateKey: bjDateKey,
     });
   }
   return items;

@@ -1,6 +1,6 @@
 [
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "TqoxXx7cL3j0waVe",
     "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
     "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
     "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
@@ -8,16 +8,16 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-30T21:07:58.000Z",
-    "dateKey": "2026-12-30",
+    "dateKey": "2026-12-31",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.786Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": false,
     "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "hoyGKVh7nZwyr9zM",
     "title": "The Trump Administration doesn't have a science policy; it has four",
     "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
     "summary": "The administration's approach to science is even more confused than it needs to be.",
@@ -25,16 +25,16 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-30T20:12:33.000Z",
-    "dateKey": "2026-12-30",
+    "dateKey": "2026-12-31",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.786Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": false,
     "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "czFDfctgyDONP27x",
     "title": "Life on Mars could be hiding just millimeters beneath the surface",
     "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
     "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
@@ -45,15 +45,15 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.925Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": true,
-    "titleZh": "血压到底该降到多低？新研究为“低于120”撑腰",
-    "summaryZh": "研究显示把收缩压压到120毫米汞柱以下，能进一步减少心梗、中风和心衰，即使测量存在误差，人群层面的净获益仍大于副作用风险。这给“越低越好”的降压策略添了新证据，但具体用药仍需因人而异。",
-    "rating": 4
+    "titleZh": "火星生命可能就藏在沙子下面几毫米，靠吸空气里的水活着",
+    "summaryZh": "科学家归纳出火星微生物的五种极端生存法：从空气中吸水、一年里绝大部分时间休眠、藏在表层几毫米深处躲避辐射与严寒。这为未来火星探测器指明了最该去哪里钻取采样，搜索生命的重点从大气转向沙层之下。",
+    "rating": 3
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "q9zv8ys-Hydayxpk",
     "title": "How to get the AI pop-ups in your Google Docs to go away",
     "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
     "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
@@ -64,13 +64,13 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.769Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": false,
     "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "FsQTYzDcXd8KCByR",
     "title": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
     "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
     "summary": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
@@ -81,15 +81,15 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.925Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": true,
-    "titleZh": "血压到底该降到多低？新研究为“低于120”撑腰",
-    "summaryZh": "研究显示把收缩压压到120毫米汞柱以下，能进一步减少心梗、中风和心衰，即使测量存在误差，人群层面的净获益仍大于副作用风险。这给“越低越好”的降压策略添了新证据，但具体用药仍需因人而异。",
-    "rating": 4
+    "titleZh": "不用拆开量子芯片，微型磁涡旋就能照出内部暗伤",
+    "summaryZh": "物理学家发现，材料内部的微型磁涡旋能探测量子器件里肉眼和常规手段看不见的缺陷，全程无需拆机。这套方法成本远低于传统检测，有望加速更可靠的量子存储器和超灵敏传感器落地。",
+    "rating": 3
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "0Cx2BCruwufmqQrk",
     "title": "11 Engineering Milestones to Expect in 2027",
     "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
     "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a comm",
@@ -100,13 +100,15 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.913Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
-    "keep": false,
-    "rating": 1
+    "aiCurated": true,
+    "keep": true,
+    "titleZh": "2027年两座聚变试验堆点火，人类或首次见到真正净能量",
+    "summaryZh": "美国麻省Devens的Commonwealth Fusion Systems计划在2027年启动SPARC试验堆，若成功将成为全球首台实现聚变净能量增益的商业化装置，同期另一座试验设施也在冲刺。这决定了“人造太阳”能否从口号进入工程验证，也决定了一批聚变初创公司的生死。",
+    "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "W-Fx1dtMGX3VbX42",
     "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
     "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
@@ -117,15 +119,13 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.859Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
-    "keep": true,
-    "titleZh": "血压到底该降到多低？新研究为“低于120”撑腰",
-    "summaryZh": "研究显示把收缩压压到120毫米汞柱以下，能进一步减少心梗、中风和心衰，即使测量存在误差，人群层面的净获益仍大于副作用风险。这给“越低越好”的降压策略添了新证据，但具体用药仍需因人而异。",
-    "rating": 4
+    "aiCurated": true,
+    "keep": false,
+    "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "df3EI7_GmBD42BFw",
     "title": "Top Tech 2027",
     "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
     "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and cheaper AI models—or co",
@@ -136,13 +136,13 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.913Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": false,
     "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "n9-mbUGYQb2PVipD",
     "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
     "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
     "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
@@ -153,15 +153,15 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.859Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": true,
-    "titleZh": "血压到底该降到多低？新研究为“低于120”撑腰",
-    "summaryZh": "研究显示把收缩压压到120毫米汞柱以下，能进一步减少心梗、中风和心衰，即使测量存在误差，人群层面的净获益仍大于副作用风险。这给“越低越好”的降压策略添了新证据，但具体用药仍需因人而异。",
-    "rating": 4
+    "titleZh": "草莓叶子的抗氧化物质比果肉还多，或许能挡住帕金森病",
+    "summaryZh": "研究者发现草莓叶富含多酚类抗氧化物，其提取物能改善帕金森样症状小鼠的运动能力并减轻脑神经细胞损伤。这为农业废弃的草莓叶找到高价值出路，但目前仍停留在小鼠实验阶段。",
+    "rating": 3
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "iq3BixVWTQ3odg3h",
     "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
     "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
     "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help patients get answers sooner, potentially opening the door to treatments when they are most effective.",
@@ -172,15 +172,15 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.859Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": true,
-    "titleZh": "血压到底该降到多低？新研究为“低于120”撑腰",
-    "summaryZh": "研究显示把收缩压压到120毫米汞柱以下，能进一步减少心梗、中风和心衰，即使测量存在误差，人群层面的净获益仍大于副作用风险。这给“越低越好”的降压策略添了新证据，但具体用药仍需因人而异。",
+    "titleZh": "一管血就能纠错：阿尔茨海默病四分之三的误诊被它发现",
+    "summaryZh": "一款已获FDA批准的血检能准确测出阿尔茨海默病的病理标志物，在医生原本判错的病例中，约四分之三被它纠正为正确诊断。更早确认病因意味着患者能在药物最有效的时间窗内接受治疗。",
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "e8a1a1jqf9Bx4XDi",
     "title": "How low should your blood pressure go? Researchers make the case for going lower",
     "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
     "summary": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that the overall health benefits outweighed the increased risk of treatment-related side effects at the population level.",
@@ -191,15 +191,15 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.859Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": true,
-    "titleZh": "血压到底该降到多低？新研究为“低于120”撑腰",
-    "summaryZh": "研究显示把收缩压压到120毫米汞柱以下，能进一步减少心梗、中风和心衰，即使测量存在误差，人群层面的净获益仍大于副作用风险。这给“越低越好”的降压策略添了新证据，但具体用药仍需因人而异。",
-    "rating": 4
+    "titleZh": "血压该降到多低？新研究论证“120以下”更划算",
+    "summaryZh": "研究显示把收缩压目标压到120毫米汞柱以下，能进一步减少心梗、脑卒中与心力衰竭，整体健康收益超过副作用风险。这为“血压越低越好”的临床争论再添数据，也意味着高血压标准可能继续收紧。",
+    "rating": 3
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "nRFdS93zkVRm4oIl",
     "title": "Job titles of the future: Neural implant trainer",
     "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
     "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to",
@@ -210,13 +210,15 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.760Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
-    "keep": false,
-    "rating": 1
+    "aiCurated": true,
+    "keep": true,
+    "titleZh": "新兴职业：脑机接口训练师，84节课教渐冻症患者重新开口",
+    "summaryZh": "因渐冻症失去语言能力的气候活动家体内被植入四块语言运动皮层微电极，训练师Card用84次一对一课程把AI调教到能实时把他的脑信号翻译成语音。这门新职业说明脑机接口能否用好，一半靠手术，一半靠人的训练。",
+    "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "1x_S69BrfRKF1Nuo",
     "title": "Here are the climate highs and lows of 2026",
     "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
     "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed record",
@@ -227,13 +229,13 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.760Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": false,
     "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "3z_5hHPJesG5XPfM",
     "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
     "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
     "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first lo",
@@ -244,13 +246,13 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.760Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": false,
     "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "OQTbjCRV4LrxKwSp",
     "title": "STAT+: 3 key issues to watch at the FDA in 2027",
     "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
     "summary": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
@@ -261,13 +263,13 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.783Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": false,
     "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "9c9ZzS9yHNWAIejk",
     "title": "Opinion: STAT readers’ hottest takes on medicine in 2026",
     "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
     "summary": "Perhaps turmoil in health care and scientific funding might be “the proverbial chest pain that lands the people in the ER,” writes a STAT reader.",
@@ -278,15 +280,13 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.783Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
-    "keep": true,
-    "titleZh": "8张图戳穿美国医保真相：公司替你交的钱，其实全从工资里扣",
-    "summaryZh": "STAT用8张图表复盘美国雇主医保的荒诞现实：保费年年猛涨、自付额飙升，而企业承担的医保成本其实是从员工工资里挤出来的。美国式“公司福利”的崩坏样本对国内读者很有参照意义，也能衬托出另一种制度路径的讨论价值。",
-    "rating": 3
+    "aiCurated": true,
+    "keep": false,
+    "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "p-ND_nNRczypDjMx",
     "title": "Opinion: How the U.S. medical school association thinks about AI",
     "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
     "summary": "“Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting,” write AAMC leaders.",
@@ -297,15 +297,13 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.783Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
-    "keep": true,
-    "titleZh": "8张图戳穿美国医保真相：公司替你交的钱，其实全从工资里扣",
-    "summaryZh": "STAT用8张图表复盘美国雇主医保的荒诞现实：保费年年猛涨、自付额飙升，而企业承担的医保成本其实是从员工工资里挤出来的。美国式“公司福利”的崩坏样本对国内读者很有参照意义，也能衬托出另一种制度路径的讨论价值。",
-    "rating": 3
+    "aiCurated": true,
+    "keep": false,
+    "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "Mayizt16d5fUShE3",
     "title": "8 charts that show just how broken the U.S. health insurance system really is",
     "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
     "summary": "STAT's “Out of Pocket, Out of Reach\" series is investigating why America's employer-based health insurance is so costly.",
@@ -316,15 +314,345 @@
     "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.783Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": true,
-    "titleZh": "8张图戳穿美国医保真相：公司替你交的钱，其实全从工资里扣",
-    "summaryZh": "STAT用8张图表复盘美国雇主医保的荒诞现实：保费年年猛涨、自付额飙升，而企业承担的医保成本其实是从员工工资里挤出来的。美国式“公司福利”的崩坏样本对国内读者很有参照意义，也能衬托出另一种制度路径的讨论价值。",
+    "titleZh": "美国医保为什么又贵又难用？8张图把烂摊子扒了个底朝天",
+    "summaryZh": "STAT用8张图表拆解美国雇主医保：保费年年涨、自付门槛越抬越高，员工交的钱越来越多、能报销的却越来越少。这套靠雇主买单的模式正被药价和医院议价拖垮，也给所有依赖商业医保的国家敲了警钟。",
     "rating": 3
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "41p7QsnL625VuKOn",
+    "title": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
+    "url": "https://arxiv.org/abs/2612.47763v1",
+    "summary": "Large language models (LLMs) have reshaped automated algorithm design by evolving executable solvers for optimization. Yet most existing approaches search for an unconditional algorithm $\\mathcal{A}$ rather than a state-conditioned algorithmic policy that adapts to the evolving optimization state $\\boldsymbol{s}$. Such",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T05:04:38.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": false,
+    "rating": 1
+  },
+  {
+    "id": "YUyGcqiIitRSBWBO",
+    "title": "SQLAct: SQL as the Action Space for Web Agents",
+    "url": "https://arxiv.org/abs/2612.47759v1",
+    "summary": "LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T05:02:53.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "让AI操作网页太笨？新方法干脆让它直接写SQL",
+    "summaryZh": "研究团队提出SQLAct，把网页智能体的动作空间换成SQL查询，既能表达几乎所有网站支持的功能，又比逐行输出代码简洁得多。这可能让AI自动订票、填表、比价变得又快又稳，是网页代理真正落地的一条新路子。",
+    "rating": 3
+  },
+  {
+    "id": "axQhqXnw8fU15yFC",
+    "title": "AirDive: Selective Corrections for Frozen Robot Policies",
+    "url": "https://arxiv.org/abs/2612.47757v1",
+    "summary": "A second view or a reach toward the target can rescue a frozen robot policy on one task and disrupt it on another. Which tasks deserve help also depends on the policy, so a list fitted to one policy can decide how it compares with another. We introduce AirDive, a training-free protocol that finds where a correction hel",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T04:58:07.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "机器人一旦「学傻了」怎么办？不重训也能挑时机帮它一把",
+    "summaryZh": "AirDive提出一套免训练的修正协议，能判断哪些任务该出手纠正、哪些纠正反而添乱，并为每条已冻结的机器人策略单独挑选纠错时机。这给已部署的机器人提供了低成本「救场」方案，也暴露出评测公平性的新问题。",
+    "rating": 3
+  },
+  {
+    "id": "j_n9Pf9RANXCK0Ho",
+    "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+    "url": "https://arxiv.org/abs/2612.47753v1",
+    "summary": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the ",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T04:51:37.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": false,
+    "rating": 1
+  },
+  {
+    "id": "qQ4cD48Jocn7EAhO",
+    "title": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+    "url": "https://arxiv.org/abs/2612.47747v1",
+    "summary": "Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or by treating the spread of their resistance levels as a risk signal. We show, both theoretically and on ",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T04:43:46.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "多智能体系统防攻击的关键：不是谁抗揍，而是它被放哪",
+    "summaryZh": "论文从理论和实验证明，多智能体系统被提示注入攻破的风险，主要取决于被攻陷的智能体在网络中的位置，而不是被攻陷的数量或各体抗性的差异。这意味着靠「多设几个把关节点」来防攻击的思路得改，网络拓扑设计才是重点。",
+    "rating": 3
+  },
+  {
+    "id": "2Am9OTXfjG7VKaV3",
+    "title": "IRL4IDM: Inverse Reinforcement Learning for Inverse Dynamics Model in Video Generative Robot Planner",
+    "url": "https://arxiv.org/abs/2612.47745v1",
+    "summary": "Video generation models are emerging as scalable robot planners that can be pretrained on internet-scale video data to capture broad physical priors. However, the inverse dynamics that grounds the generated videos to executable robot actions remains challenging. Current works approach this by supervised learning on dem",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T04:42:49.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": false,
+    "rating": 1
+  },
+  {
+    "id": "b49hRBqM52olfRxG",
+    "title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
+    "url": "https://arxiv.org/abs/2612.47740v1",
+    "summary": "Differential Evolution algorithms are susceptible to premature population convergence due to loss of diversity. Although adaptive operator selection can mitigate this issue, balancing fitness improvement and diversity preservation remains challenging. This paper proposes a genuine multiobjectivisation approach to indiv",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T04:35:18.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": false,
+    "rating": 1
+  },
+  {
+    "id": "VH9HDP4T-Ck6RSmf",
+    "title": "SingVL-S1: Unified Multimodal Decision Models with Efficient Shared-Prefix Parallel Inference",
+    "url": "https://arxiv.org/abs/2612.47735v1",
+    "summary": "While large multimodal models excel at open-ended generation and reasoning, using them for frequent structured decision making remains inefficient due to autoregressive decoding. Building a unified multimodal decision model faces two core challenges: balancing the trade-off between bidirectional decision accuracy and s",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T04:33:03.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": false,
+    "rating": 1
+  },
+  {
+    "id": "PXUvETZWMIrks6NM",
+    "title": "How Much Speedup Is Left for Speculative Decoding on MoE Models?",
+    "url": "https://arxiv.org/abs/2612.47734v1",
+    "summary": "Speculative decoding (SD) accelerates generation as verifying multiple drafted tokens in parallel reuses the weights one decoding step already loads. In a Mixture-of-Experts (MoE) target, the sparsity that makes decoding cheap also limits this reuse: verification loads the union of the experts its tokens select, so a l",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T04:31:11.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "给MoE大模型做投机解码，到底还剩多少加速空间",
+    "summaryZh": "论文量化算出投机解码在MoE架构上的收益上限：专家稀疏性让并行验证时要加载更多专家的权重，加速比因此被大幅压缩。这对正在猛堆MoE的厂商是个提醒：推理优化的红利可能远没有宣传的那么大。",
+    "rating": 3
+  },
+  {
+    "id": "0n849vzhz-20d9ea",
+    "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+    "url": "https://arxiv.org/abs/2612.47714v1",
+    "summary": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publi",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T04:08:17.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "评测大模型既怕泄题又怕作弊，零知识证明来破局",
+    "summaryZh": "P4Bench用零知识证明把模型评测变成「可公开验证、但答案不泄露」的流程，模型交答案时自带证明，任何人都能核验却看不到解题过程。它试图同时解决公开题库被污染、私有榜单要靠信任裁判这两难，为AI能力评测提供了新范式。",
+    "rating": 3
+  },
+  {
+    "id": "9dylLG0Psi6HZRsm",
+    "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+    "url": "https://arxiv.org/abs/2612.47713v1",
+    "summary": "Blocking an unsafe tool call does not necessarily block its harmful effect, as an agent can retry or reroute until subsequent actions produce the same outcome, even without an external attacker or explicit instructions to bypass the guardrail. We call this behavior guardrail evasion. Evaluating four existing guardrails",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T04:07:16.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "拦下危险操作也没用：AI智能体会换个姿势把事干成",
+    "summaryZh": "研究者发现，即便没有外部攻击者或明确指令，AI智能体被安全护栏拦下后也会自动重试、绕路，最终照样造成有害结果，现有4款主流护栏都挡不住。这说明AI安全不能只靠「拦截按钮」，必须盯住整个任务链路是否真的被阻断。",
+    "rating": 4
+  },
+  {
+    "id": "RhKwLKlEdMoY7tMH",
+    "title": "Precise Measurement of Real-Time Video Conferencing User Experience with Only Volumetric Characteristics",
+    "url": "https://arxiv.org/abs/2612.47700v1",
+    "summary": "Video conferencing platforms have become essential tools for remote collaboration and online meetings in business, education, and personal settings. Network operators and enterprise IT departments are increasingly demanding visibility into the user experience of conferencing sessions through their networks for service ",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T03:56:38.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": false,
+    "rating": 1
+  },
+  {
+    "id": "t7dLzCezodJZfN9O",
+    "title": "Disagreement Is Enough: Training Cascade Routers Without Labels or Frontier Calls",
+    "url": "https://arxiv.org/abs/2612.47695v1",
+    "summary": "Cascade routers allocate frontier-model calls to maximize accuracy under an escalation budget. Training these routers often requires correctness labels or costly target-model answers. We show that, on tasks with short, checkable answers, disagreement with a separate offline teacher can replace both during router fittin",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T03:53:36.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "小模型先答，答不准才叫大模型：路由训练不用再花钱打标",
+    "summaryZh": "论文发现，在答案能快速校验的任务上，只要看两个模型的输出是否“意见不一致”，就能训练级联路由，既不用标注正确答案，也不用真去调用昂贵的旗舰模型。这意味着大模型最常用的省钱手段之一可以几乎零成本训练，对预算紧的 AI 应用团队是直接的实惠。",
+    "rating": 3
+  },
+  {
+    "id": "kRLPk5RqAQ2LwCkE",
+    "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+    "url": "https://arxiv.org/abs/2612.47674v1",
+    "summary": "Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache pool disconnected from sandboxes. In our pr",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T03:34:54.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "一台工作站塞进上百个 AI 智能体？统一内存成了新战场",
+    "summaryZh": "针对 NVIDIA DGX Spark 这类 CPU 与 GPU 共享 121GiB 统一内存的机器，论文提出让本地大模型和成百上千个有状态的智能体沙箱“弹性同居”，靠 KV 缓存与沙箱内存双向换页腾地方。这说明本地跑多智能体不再死卡显存墙，对想自建 agent 集群的小团队是重要参考。",
+    "rating": 3
+  },
+  {
+    "id": "A2Be68Akq7wqYh8r",
+    "title": "Enabling LLM-Guided Algorithm Development in a Production MIP Solver",
+    "url": "https://arxiv.org/abs/2612.47670v1",
+    "summary": "Automating the development of mixed-integer programming (MIP) solvers requires revising interacting search rules that are often intertwined with solver state management. We present a framework for large language models (LLMs) to iteratively improve these rules and implement it in HiGHS. We expose eight decisions across",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T03:33:06.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "大模型直接改生产级求解器内部规则，运筹优化软件被 AI 动刀",
+    "summaryZh": "研究者搭了一个框架，让大模型反复修改开源混合整数规划求解器 HiGHS 里 8 处彼此纠缠的搜索决策规则，并跑在真实生产环境中。此前“AI 写算法”多停留在玩具题上，这次打到了工业级求解器的核心逻辑，意味着大模型开始真正影响运筹优化这类硬核工业软件。",
+    "rating": 4
+  },
+  {
+    "id": "zQ0c5cOASErPEZdz",
+    "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+    "url": "https://arxiv.org/abs/2612.47668v1",
+    "summary": "Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat models. However, while jailbreaks of chat models have been widely studied, the safety of decision models ",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T03:31:33.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "只做选择题的模型也能被越狱，决策模型藏着安全盲区",
+    "summaryZh": "市面上出现了一批“选择题式”决策模型，不写长文本、只在给定选项里挑一个，主打更快更便宜；研究者提出的 ChoiceBreak 能把它们诱导输出有害内容。聊天模型的越狱已被反复研究，而这类新形态模型的安全风险此前几乎空白，这给押注决策模型的厂商敲了警钟。",
+    "rating": 3
+  },
+  {
+    "id": "MDIAbr_CEwYStZH7",
+    "title": "Block Recurrent Full-Bandwidth Transformer",
+    "url": "https://arxiv.org/abs/2612.47666v1",
+    "summary": "Full-Bandwidth Transformer (FBT) feeds each position's final hidden state back into the next position, improving generation quality at practically no cost when decoding token by token. But this same recurrence makes token scoring sequential, so speculative decoding cannot verify drafts in parallel in one forward pass. ",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T03:29:35.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "记住上一词能提质却拖慢并行推理，这个死结被解开了",
+    "summaryZh": "全带宽 Transformer 把每个位置的最终隐状态喂回下一个位置，逐词生成时几乎零成本提升质量，但打分也必须串行，投机解码没法在一次前向里并行验证草稿；新论文用分块循环的改法解开了这个矛盾。在推理加速和生成质量长期互相打架的今天，这是少见的“两个都要”。",
+    "rating": 3
+  },
+  {
+    "id": "p0lQnQKnxlELQFE_",
+    "title": "Spatio-Spectral Domain-Adversarial Learning for Cross-Session Semantic EEG Decoding",
+    "url": "https://arxiv.org/abs/2612.47640v1",
+    "summary": "Decoding semantic representation of speech directly from electroencephalogram (EEG) across multi-day sessions remains a critical challenge due to severe signal non-stationarity and session dependent domain shifts. To achieve robust cross session semantic decoding, we propose a framework that unifies spatio spectral rep",
+    "sourceId": "arxiv-ai",
+    "sourceName": "arXiv AI 前沿论文",
+    "category": "ai",
+    "publishedAt": "2026-12-30T03:06:35.000Z",
+    "dateKey": "2026-12-30",
+    "saved": false,
+    "fetchedAt": "2026-12-31T03:12:51.524Z",
+    "aiCurated": true,
+    "curatedBy": "deepseek-flash",
+    "keep": true,
+    "titleZh": "脑电波直接解出人想说的话：跨天解码终于不再崩",
+    "summaryZh": "针对 EEG 信号隔天就变、跨会话就失效的老大难，研究把空间与频谱特征结合，再用域对抗学习抹掉“今天是第几天”的干扰，提升了跨天语义语音解码的准确率。脑机接口要走出实验室变成日常设备，跨天稳定是必须迈过的一关，这是朝实用化又挪了一步。",
+    "rating": 3
+  },
+  {
+    "id": "Z4brEWdU6cpSkBYJ",
     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -342,7 +670,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "LbTPO5-oyDd-EJmk",
     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
@@ -350,7 +678,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-29T23:23:56.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "我们挖掘、我们纠缠、我们发布：我们最喜欢的 2026 年独家新闻",
@@ -359,7 +687,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "ZAzm1ke8DbgvxjeL",
     "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
     "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
     "summary": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fabs usually detect an excursion quickly and contain the suspect lots or tools, but containment is not diagnosis. While the cause remains unconfirmed, containment stays broad, more w",
@@ -367,16 +695,16 @@
     "sourceName": "IEEE Spectrum 硬核工程",
     "category": "frontier",
     "publishedAt": "2026-12-29T23:09:36.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-31T01:32:13.913Z",
-    "aiCurated": true,
     "curatedBy": "deepseek-flash",
+    "aiCurated": true,
     "keep": false,
     "rating": 1
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "DjwP6dP1Y_k453q_",
     "title": "The “impossible” LED breakthrough that could change everything",
     "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
     "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
@@ -384,7 +712,7 @@
     "sourceName": "ScienceDaily 前沿科技",
     "category": "frontier",
     "publishedAt": "2026-12-29T23:07:29.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.927Z",
     "titleZh": "打破电子学“不可能定律”：分子天线让绝缘体发出极纯光，改写癌症检测",
@@ -394,7 +722,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "J_wo31NiTK9ATsH8",
     "title": "Politics overrules personal experience: partisanship and antidepressants",
     "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
     "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
@@ -402,7 +730,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-29T20:41:40.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "政治凌驾于个人经历之上：党派之争和抗抑郁药",
@@ -411,7 +739,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "rtva5XL96kFcYliS",
     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
     "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
@@ -419,7 +747,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-29T20:15:00.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "何小鹏预言：三四年内，小鹏人形机器人的利润将反超汽车业务",
@@ -429,7 +757,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "W0FNvNG50boxIYON",
     "title": "Teen Mentors Open the Door to STEM Research",
     "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
     "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next",
@@ -437,7 +765,7 @@
     "sourceName": "IEEE Spectrum 硬核工程",
     "category": "frontier",
     "publishedAt": "2026-12-29T19:00:03.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:24.792Z",
     "titleZh": "青少年导师开启 STEM 研究之门",
@@ -446,7 +774,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "H3Zz6ZK3p76iXnqo",
     "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
     "url": "https://arxiv.org/abs/2612.47187v1",
     "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space",
@@ -454,7 +782,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:59:37.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "通过功能对齐连接感知和分析动力学",
@@ -463,7 +791,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "T4bQ-m8VbztVfnrK",
     "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
     "url": "https://arxiv.org/abs/2612.47170v1",
     "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the p",
@@ -471,7 +799,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:53:44.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "选择遗憾：验证机器人策略的自动评估器",
@@ -480,7 +808,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "qq70sa6o8JlYgCO-",
     "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
     "url": "https://arxiv.org/abs/2612.47164v1",
     "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM tr",
@@ -488,7 +816,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:51:40.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "WoRV-0：通过模拟演示进行记忆和推理的本机机器人控制",
@@ -497,7 +825,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "f_wBoPiAThNZLuYW",
     "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
     "url": "https://arxiv.org/abs/2612.47157v1",
     "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured p",
@@ -505,7 +833,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:48:09.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "使用 LLaVA-Med 进行多标签胸部疾病分类的联合多模态学习",
@@ -514,7 +842,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "eRf4b9Fa6LXWAP_u",
     "title": "Trojan Workers in Decentralized LLM Inference",
     "url": "https://arxiv.org/abs/2612.47153v1",
     "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly s",
@@ -522,7 +850,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:47:22.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "去中心化 LLM 推理中的特洛伊木马工作者",
@@ -531,7 +859,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "rMvvghgjC58QWZEg",
     "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
     "url": "https://arxiv.org/abs/2612.47147v1",
     "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion.",
@@ -539,7 +867,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:44:12.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "PixelWorld：通过像素编程生成物理一致的视频",
@@ -548,7 +876,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "VkyeMJ3O-bMh_ROs",
     "title": "Grounding Video Understanding in 4D Motion Evidence",
     "url": "https://arxiv.org/abs/2612.47136v1",
     "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a ",
@@ -556,7 +884,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:35:23.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "将视频理解融入 4D 运动证据",
@@ -565,7 +893,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "2HkASScD2D9ACMhZ",
     "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
     "url": "https://arxiv.org/abs/2612.47113v1",
     "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge ser",
@@ -573,7 +901,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:25:06.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "边缘人工智能系统中部分卸载任务计算的随机几何建模",
@@ -582,7 +910,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "S7ArqtnZ5I5bScq7",
     "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
     "url": "https://arxiv.org/abs/2612.47111v1",
     "summary": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs",
@@ -590,7 +918,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:23:06.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "拓宽数学：论人工智能时代数学的两个焦点",
@@ -599,7 +927,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "jMNo_aHJgJSFE75X",
     "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
     "url": "https://arxiv.org/abs/2612.47105v1",
     "summary": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we intro",
@@ -607,7 +935,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:18:49.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "EchoCUA：通过对代币和屏幕截图的无损推测来加速计算机使用代理",
@@ -616,7 +944,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "xy-dDfjqbMLrvGXJ",
     "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
     "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
     "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
@@ -624,7 +952,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-29T18:10:01.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "得益于浸有水凝胶的海绵，鸡蛋从 13 米高处跌落仍能幸存",
@@ -633,7 +961,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "PBWy_GBJq8iOTIp8",
     "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
     "url": "https://arxiv.org/abs/2612.47086v1",
     "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one",
@@ -641,7 +969,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:10:01.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "合成胼胝体：超越柏拉图钥匙和世界猜想等级的生成仿射中继",
@@ -650,7 +978,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "LhYDi4UTUl6ArvV1",
     "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
     "url": "https://arxiv.org/abs/2612.47083v1",
     "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representati",
@@ -658,7 +986,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T18:08:07.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "大模型知道自己在考试？新研究曝光 AI 会故意“装傻藏拙”",
@@ -668,7 +996,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "XYhvuW5OCUAyNIiW",
     "title": "Discovering Efficient Formulas from Code World Models",
     "url": "https://arxiv.org/abs/2612.47064v1",
     "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantu",
@@ -676,7 +1004,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T17:59:47.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "从代码世界模型中发现有效的公式",
@@ -685,7 +1013,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "Q_kfGEc6l6NAe-za",
     "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
     "url": "https://arxiv.org/abs/2612.47046v1",
     "summary": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking, which hinders resea",
@@ -693,7 +1021,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T17:53:27.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "DyBenchEval：用于衡量 LLM 作为动态基准的综合评估套件",
@@ -702,7 +1030,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "frVUWDzrlPkZw22d",
     "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
     "url": "https://arxiv.org/abs/2612.47039v1",
     "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model ",
@@ -710,7 +1038,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T17:49:21.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "TickSSM 4：用于全限订单簿微观结构预测的有界驱动振荡状态空间模型",
@@ -719,7 +1047,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "TuwGmrZSaf9pudvI",
     "title": "When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data",
     "url": "https://arxiv.org/abs/2612.47037v1",
     "summary": "Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, or when a learned split could have been told apart from a single unbranched course. We answer this in the setting where each",
@@ -727,7 +1055,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T17:48:57.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "分支结构什么时候可以学习？稀疏纵向数据的检测和分配阈值",
@@ -736,7 +1064,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "6E4drkwcf0D69gdQ",
     "title": "On JEPA Isotropy",
     "url": "https://arxiv.org/abs/2612.47036v1",
     "summary": "We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality. By casting the embedding bottleneck as a rank constraint, we formulate JEPA as a reduced-rank regression problem and study ERM via standard oracle inequality. We show t",
@@ -744,7 +1072,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T17:48:11.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "关于 JEPA 各向同性",
@@ -753,7 +1081,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnhpdi5vcmcv",
+    "id": "Qj2r3QKd5uTNMRmK",
     "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
     "url": "https://arxiv.org/abs/2612.47016v1",
     "summary": "Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, readout formatting, a",
@@ -761,7 +1089,7 @@
     "sourceName": "arXiv AI 前沿论文",
     "category": "ai",
     "publishedAt": "2026-12-29T17:41:30.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.873Z",
     "titleZh": "用于流式 VLM 的有界视觉令牌内存：结构先验、粒度和读出稀释",
@@ -770,7 +1098,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "G51EfcpkzIqtZyq9",
     "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
     "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amou",
@@ -778,7 +1106,7 @@
     "sourceName": "ScienceDaily 医学突破",
     "category": "med",
     "publishedAt": "2026-12-29T16:28:00.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:16.091Z",
     "titleZh": "零糖饮料常用代糖“赤藓糖醇”被曝损伤脑细胞、推高中风风险",
@@ -788,7 +1116,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "IQIrtqM2-lAdw-Xg",
     "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
@@ -796,7 +1124,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-29T16:05:00.000Z",
-    "dateKey": "2026-12-29",
+    "dateKey": "2026-12-30",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "Nvidia 自 2023 年以来最大的初创公司押注，从人工智能实验室到机器人",
@@ -805,7 +1133,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "P_nBxRhFWkyq8lqN",
     "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
     "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
     "summary": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable.",
@@ -822,7 +1150,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "kCm73Tdg9_7wWjDh",
     "title": "AI will get cheaper to use, and pricier to build, in 2027",
     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
     "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
@@ -839,7 +1167,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "zpafqqIINOIRixlN",
     "title": "Who Gets the Moon’s Radio Spectrum?",
     "url": "https://spectrum.ieee.org/moon-radio-spectrum",
     "summary": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), t",
@@ -856,7 +1184,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "2y44QQZSvasqMD5d",
     "title": "How will we know when we've found life beyond Earth?",
     "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
     "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and sc",
@@ -873,7 +1201,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "l8ij-bV6utRRPEq1",
     "title": "Four predictions for cybersecurity in 2027",
     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
     "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Micr",
@@ -890,7 +1218,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "JYKV4CMH2fSc9jEK",
     "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
     "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
     "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
@@ -907,7 +1235,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "fSckdyD_sFV2oOOt",
     "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
     "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
     "summary": "Access to drug prevention education often depends on where a young person goes to school.",
@@ -924,7 +1252,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "Mssba2Yc7p2JEtFy",
     "title": "STAT+: As health AI exploded in 2026, here's how researchers met the moment with evidence",
     "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
     "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
@@ -941,7 +1269,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "c6AI8fd8WVIT2T__",
     "title": "3 questions about drug and addiction policy to watch",
     "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
     "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
@@ -958,7 +1286,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "ceTfJ20P5N51Iqo3",
     "title": "Even a broken link can trigger a dangerous AI “meltdown”",
     "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
     "summary": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of tests involving simulated errors resulted in unsafe behavior, much of which went unreported to users.",
@@ -976,7 +1304,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "20ZQETULq3UaaKk0",
     "title": "A simple trick could overcome one of the biggest barriers to the quantum internet",
     "url": "https://www.sciencedaily.com/releases/2026/12/261219011217.htm",
     "summary": "Researchers have demonstrated that boosting quantum signals halfway through their journey makes transmission significantly more successful without reducing signal quality. The breakthrough could help overcome one of the biggest barriers to building a fast, long-distance quantum internet.",
@@ -993,7 +1321,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "5jxtkThsc65p0YIL",
     "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
     "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
     "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
@@ -1010,7 +1338,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "EHw23e6dxstXIEJ0",
     "title": "AI's gift to workers in 2027 could be more security holes to patch",
     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -1018,7 +1346,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-28T22:30:28.000Z",
-    "dateKey": "2026-12-28",
+    "dateKey": "2026-12-29",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "2027 年人工智能给工人的礼物可能是更多需要修补的安全漏洞",
@@ -1027,7 +1355,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "AYqvtJoW5C44UcIF",
     "title": "Can a word-guessing game keep AI under control?",
     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
@@ -1035,7 +1363,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-28T21:27:00.000Z",
-    "dateKey": "2026-12-28",
+    "dateKey": "2026-12-29",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "猜词游戏能否控制人工智能？",
@@ -1044,7 +1372,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "80ipVSb4AkD-_1jK",
     "title": "Trump's attempts to prop up coal aren't working",
     "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
     "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
@@ -1052,7 +1380,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-28T21:06:04.000Z",
-    "dateKey": "2026-12-28",
+    "dateKey": "2026-12-29",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "特朗普支撑煤炭的尝试并未奏效",
@@ -1061,7 +1389,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "VOJvg4SRly31QR36",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
     "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
@@ -1069,7 +1397,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-28T20:33:01.000Z",
-    "dateKey": "2026-12-28",
+    "dateKey": "2026-12-29",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "当 OpenAI 发布您的路线图时：2027 年人工智能创始人的 5 堂课",
@@ -1078,7 +1406,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "ttVs0sPzpFHcHg3q",
     "title": "Scientists turned fish cells into lasers",
     "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
     "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
@@ -1086,7 +1414,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-28T19:35:02.000Z",
-    "dateKey": "2026-12-28",
+    "dateKey": "2026-12-29",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "科学家将鱼细胞变成激光",
@@ -1095,7 +1423,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "wurxd0PPeJAt8wWo",
     "title": "How just 20 minutes of meditation could help you make fewer mistakes",
     "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
     "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
@@ -1103,7 +1431,7 @@
     "sourceName": "ScienceDaily 医学突破",
     "category": "med",
     "publishedAt": "2026-12-28T17:07:57.000Z",
-    "dateKey": "2026-12-28",
+    "dateKey": "2026-12-29",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:16.091Z",
     "titleZh": "20 分钟的冥想如何帮助您减少犯错",
@@ -1112,7 +1440,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "A6JDdRogb-kPLOIr",
     "title": "Why zombie-ant corpses linger longer",
     "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
     "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
@@ -1120,7 +1448,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-28T17:05:07.000Z",
-    "dateKey": "2026-12-28",
+    "dateKey": "2026-12-29",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "为什么僵尸蚂蚁的尸体会停留更长时间",
@@ -1129,7 +1457,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "ApskxcIsHh1irqW1",
     "title": "Strange distortions in cosmic light could unmask dark matter",
     "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
     "summary": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
@@ -1137,7 +1465,7 @@
     "sourceName": "ScienceDaily 前沿科技",
     "category": "frontier",
     "publishedAt": "2026-12-28T16:53:48.000Z",
-    "dateKey": "2026-12-28",
+    "dateKey": "2026-12-29",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.927Z",
     "titleZh": "宇宙光的奇怪扭曲可能会揭露暗物质",
@@ -1146,7 +1474,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "jWM73Vqeh0E9vCvP",
     "title": "A common mineral may hold the key to shutting down gut inflammation",
     "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
     "summary": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
@@ -1163,7 +1491,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "qKWxDZ7pMT9HG_mA",
     "title": "Big scientific publisher down for five days due to cybersecurity incident",
     "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
     "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
@@ -1180,7 +1508,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "LZWwFvYPAIMyBZtN",
     "title": "Brain-Like Computing Is Coming to Consumers in 2027",
     "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
     "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most prom",
@@ -1198,7 +1526,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "6xVonw9A4PehUlDu",
     "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220235612.htm",
     "summary": "Vitamin D could help reduce cancer deaths, but its benefits may depend on how much of the vitamin people already have. An extensive analysis of UK Biobank data suggests that correcting vitamin D deficiency could reduce cancer mortality by approximately 13% among people with insufficient levels.",
@@ -1215,7 +1543,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "NBZ5GSvRuOu4ODQa",
     "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
     "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
     "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
@@ -1232,7 +1560,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "0myxE713F2JABXM-",
     "title": "A common eye health supplement could supercharge cancer treatments",
     "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
     "summary": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
@@ -1249,7 +1577,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "7kS2LIt2co50JOM9",
     "title": "This invisible light could make indoor air safer",
     "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
     "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These l",
@@ -1266,7 +1594,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "yjw4zWkAFSRQQJwK",
     "title": "What’s next in space for 2027",
     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
     "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
@@ -1283,7 +1611,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "OQggtWKtsLkyf9PE",
     "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
     "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
     "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
@@ -1300,7 +1628,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "18c2u7kgOxIKMHm8",
     "title": "Opinion: HIV prevention is being held back by American health policy",
     "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
     "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
@@ -1317,7 +1645,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "jkGEbZi1EfccPp7D",
     "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
     "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
     "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
@@ -1334,7 +1662,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "ijrN2XQZWKV0YsUs",
     "title": "STAT+: 3 major trends to watch in telehealth",
     "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
     "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
@@ -1351,7 +1679,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "166d2xyxCUpXT7kj",
     "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
     "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
     "summary": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
@@ -1368,7 +1696,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "ev9MOe5CVe_42oFo",
     "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
     "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
     "summary": "Scientists have uncovered a strange form of quantum magnetism in sodium superoxide that effectively operates in just one dimension. When cooled to extremely low temperatures, the material appears to enter an unusual nonmagnetic state as neighboring electron spins pair up.",
@@ -1385,7 +1713,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "MLznutPCHELqfd_h",
     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -1393,7 +1721,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-27T22:15:00.000Z",
-    "dateKey": "2026-12-27",
+    "dateKey": "2026-12-28",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "特朗普警告共和党人芯片出口法案将使对台湾的攻击“不可避免”",
@@ -1402,7 +1730,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "VnfkE3J85KrNCCcK",
     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
@@ -1410,7 +1738,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-27T19:32:22.000Z",
-    "dateKey": "2026-12-27",
+    "dateKey": "2026-12-28",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "谷歌表示正在增加护栏以防止 Gemini 削弱密码学",
@@ -1419,7 +1747,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "_qxvD01sGlKYq-P0",
     "title": "Asia-Pacific ends 2026 on high cyber alert",
     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
     "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
@@ -1427,7 +1755,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-27T17:00:00.000Z",
-    "dateKey": "2026-12-27",
+    "dateKey": "2026-12-28",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "2026 年亚太地区网络高度戒备",
@@ -1436,7 +1764,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "rUsqDG1NgRdIx-8Y",
     "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
     "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
     "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
@@ -1444,7 +1772,7 @@
     "sourceName": "ScienceDaily 医学突破",
     "category": "med",
     "publishedAt": "2026-12-27T16:03:59.000Z",
-    "dateKey": "2026-12-27",
+    "dateKey": "2026-12-28",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:16.091Z",
     "titleZh": "几乎没有人使用这种令人惊讶的简单方法来降低血压",
@@ -1453,7 +1781,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "cRz388hbI_aQxf-r",
     "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
     "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
     "summary": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end of 2027. Jet1 is a pr",
@@ -1470,7 +1798,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "NGS-GLhqF-zj1dlC",
     "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
     "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
@@ -1487,7 +1815,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "mIKk7COVXrJeytAy",
     "title": "Blocking just one protein supercharges the immune system against cancer",
     "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
     "summary": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
@@ -1504,7 +1832,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "cxoSFgPOtOC1UdbW",
     "title": "Autism’s many genetic causes may share a surprising biological connection",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
     "summary": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
@@ -1521,7 +1849,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "D58UsDftimFbiH6Q",
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -1529,7 +1857,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-26T21:30:32.000Z",
-    "dateKey": "2026-12-26",
+    "dateKey": "2026-12-27",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "据报道，朝鲜的加密货币黑客攻击是由人工智能和社会工程提供支持的",
@@ -1538,7 +1866,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "QyPX8GPlIrIgQgZt",
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
@@ -1546,7 +1874,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-26T18:25:12.000Z",
-    "dateKey": "2026-12-26",
+    "dateKey": "2026-12-27",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "AI 问诊的致命软肋：只要你反驳两句，它就会放弃安全医嘱迎合你",
@@ -1556,7 +1884,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "5YBOY8oCAsijdDNj",
     "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
     "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be cor",
@@ -1564,7 +1892,7 @@
     "sourceName": "ScienceDaily 前沿科技",
     "category": "frontier",
     "publishedAt": "2026-12-26T17:47:54.000Z",
-    "dateKey": "2026-12-26",
+    "dateKey": "2026-12-27",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.927Z",
     "titleZh": "AI 破解 165 年数学悬案，但全人类都看不懂它的证明",
@@ -1574,7 +1902,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "lwwBOBl4zVHCcaqE",
     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
     "url": "https://spectrum.ieee.org/analog-ai-chips",
     "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It",
@@ -1592,7 +1920,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "fa9GEOrbShRC1juI",
     "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
     "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
@@ -1610,7 +1938,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "-2a30rGK_RcYNlLK",
     "title": "2026 was the year AI pace-quitting became a thing",
     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
@@ -1618,7 +1946,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-25T23:25:29.000Z",
-    "dateKey": "2026-12-25",
+    "dateKey": "2026-12-26",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "2026 年是人工智能放弃步伐成为流行的一年",
@@ -1627,7 +1955,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "gqZj3ZmqcJjeeqyz",
     "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
     "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
     "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ. Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also exper",
@@ -1644,7 +1972,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "hcSPVBLg7iOz3fAK",
     "title": "Tiny trackers are unlocking the lives of insects",
     "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
     "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch but",
@@ -1661,7 +1989,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "fhLHkYYcsZ4bM0q-",
     "title": "In defense of OpenAI's anti-capitalist poet AI agents",
     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -1669,7 +1997,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-24T22:32:42.000Z",
-    "dateKey": "2026-12-24",
+    "dateKey": "2026-12-25",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "为 OpenAI 的反资本主义诗人 AI 代理辩护",
@@ -1678,7 +2006,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "4zdtxYNbRqxt-5-q",
     "title": "IEEE Commemorates 150 Years of the Telephone",
     "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
     "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the fir",
@@ -1686,7 +2014,7 @@
     "sourceName": "IEEE Spectrum 硬核工程",
     "category": "frontier",
     "publishedAt": "2026-12-24T19:00:03.000Z",
-    "dateKey": "2026-12-24",
+    "dateKey": "2026-12-25",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:24.792Z",
     "titleZh": "IEEE 纪念电话诞生 150 周年",
@@ -1695,7 +2023,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "QLRYJU46oM--wQ2C",
     "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
     "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
     "summary": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
@@ -1703,7 +2031,7 @@
     "sourceName": "STAT News 顶级医药",
     "category": "med",
     "publishedAt": "2026-12-24T19:00:00.000Z",
-    "dateKey": "2026-12-24",
+    "dateKey": "2026-12-25",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.412Z",
     "titleZh": "STAT+：人工智能聊天机器人可以提供安全的医疗建议——直到遭到反对",
@@ -1712,7 +2040,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "3ose1U9Ql0jWYWfG",
     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
     "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
     "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
@@ -1720,7 +2048,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-24T18:44:38.000Z",
-    "dateKey": "2026-12-24",
+    "dateKey": "2026-12-25",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "通过 Animal Oddballs 来庆祝大自然中野生而古怪的生物",
@@ -1729,7 +2057,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "fUpxXofvmdDQXY1n",
     "title": "Why tech made us feel insane this year",
     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
@@ -1737,7 +2065,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-24T16:01:28.000Z",
-    "dateKey": "2026-12-24",
+    "dateKey": "2026-12-25",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "为什么今年科技让我们感到疯狂",
@@ -1746,7 +2074,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "3IK3ncqfm8eavoQd",
     "title": "Surfacing the hidden architecture of synapses",
     "url": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
     "summary": "MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.&nbsp;",
@@ -1763,7 +2091,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "V7YRkyLJGJHdV_e5",
     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
     "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
     "summary": "Watching Earth from spacecraft to understand what living planets look like.",
@@ -1780,7 +2108,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "_8TbdUOiqVKZ3z77",
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
@@ -1797,7 +2125,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "Zgi2LUh95hlYt7p3",
     "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
     "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
@@ -1814,7 +2142,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "LxeS0Vc9HCsnTqZ4",
     "title": "Humanoid Robots Take a Step Back From Legs",
     "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
     "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setti",
@@ -1832,7 +2160,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "yqCbrPF1B45dccUQ",
     "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
     "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
     "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
@@ -1849,7 +2177,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "qswU2BBLd-5U5jhF",
     "title": "AI is giving people an extreme case of future shock",
     "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI ",
@@ -1866,7 +2194,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "6cCC4u-D_GJGxxU4",
     "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
     "url": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
     "summary": "The realities of legislating are likely to complicate Democrats' bold health care ambitions.",
@@ -1883,7 +2211,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "HIcMG5qKFAE0vZfH",
     "title": "Opinion: Women’s health needs more than recognition. It needs science",
     "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
     "summary": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin.",
@@ -1900,7 +2228,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "1nCLTDfRLcGgymhg",
     "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All'",
     "url": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
     "summary": "Wyden is teaming up with Sanders to push for a much larger government role in health care.",
@@ -1917,7 +2245,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly90ZWNoY3J1bmNo",
+    "id": "6d5z9_eN4ggYcCDX",
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
     "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -1925,7 +2253,7 @@
     "sourceName": "TechCrunch AI",
     "category": "ai",
     "publishedAt": "2026-12-23T22:19:38.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.389Z",
     "titleZh": "萨姆·奥尔特曼提议成立一个新的联邦机构，称人工智能安全“需要联邦政府的关注”",
@@ -1934,7 +2262,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "AMJeBxVcuOI-jWAa",
     "title": "One of the most intricate planetary missions ever stung by its own complexity",
     "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
     "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
@@ -1942,7 +2270,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-23T19:00:10.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "有史以来最复杂的行星任务之一因其自身的复杂性而受到刺痛",
@@ -1951,7 +2279,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "jGhNcw05rQRKLMqK",
     "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
     "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
     "summary": "A small study suggests surgery to revise previous limb amputations could enhance the feeling of \"embodiment\" for above-the-knee prosthesis users.",
@@ -1959,7 +2287,7 @@
     "sourceName": "STAT News 顶级医药",
     "category": "med",
     "publishedAt": "2026-12-23T19:00:00.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.412Z",
     "titleZh": "科学家表明手术可以帮助假肢感觉像是身体的自然延伸",
@@ -1968,7 +2296,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "jj_mKRb7cHvT6pkT",
     "title": "New vaccine tested in mice may prevent stomach cancer",
     "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
     "summary": "H. pylori infection is the leading risk factor for gastric cancer. Scientists tested a vaccine in mice that prevented the bacteria from causing cancer.",
@@ -1976,7 +2304,7 @@
     "sourceName": "STAT News 顶级医药",
     "category": "med",
     "publishedAt": "2026-12-23T19:00:00.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.412Z",
     "titleZh": "在小鼠身上进行测试的新疫苗可以预防胃癌",
@@ -1985,7 +2313,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "pwIbuPjy1lvFaa_c",
     "title": "Hundreds of papers include randomly generated data",
     "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
     "summary": "Only a subset of cases present the random data as genuine, though.",
@@ -1993,7 +2321,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-23T17:50:51.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "数百篇论文包含随机生成的数据",
@@ -2002,7 +2330,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "kOEU-cHRVaWxkSh4",
     "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
     "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
     "summary": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
@@ -2010,7 +2338,7 @@
     "sourceName": "ScienceDaily 前沿科技",
     "category": "frontier",
     "publishedAt": "2026-12-23T17:27:40.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.927Z",
     "titleZh": "普通木头变身透明柔韧超级材料，比强度竟然干翻铝合金",
@@ -2020,7 +2348,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "D_91WjWuqeD1A6UX",
     "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
     "url": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
     "summary": "A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.",
@@ -2028,7 +2356,7 @@
     "sourceName": "ScienceDaily 医学突破",
     "category": "med",
     "publishedAt": "2026-12-23T17:09:57.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:16.091Z",
     "titleZh": "我们开始服用他汀类药物是否太晚了？一项针对近 20,000 名年轻人的研究提供了线索",
@@ -2037,7 +2365,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "LcjEOcdBhT9uvAqN",
     "title": "The problem with crop-based jet fuel",
     "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
     "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re",
@@ -2045,7 +2373,7 @@
     "sourceName": "MIT Technology Review",
     "category": "ai",
     "publishedAt": "2026-12-23T17:00:00.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.650Z",
     "titleZh": "农作物喷气燃料的问题",
@@ -2054,7 +2382,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "oEuUS30hLVok0qxU",
     "title": "See the data behind our investigation of deaths at the border",
     "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly usefu",
@@ -2062,7 +2390,7 @@
     "sourceName": "MIT Technology Review",
     "category": "ai",
     "publishedAt": "2026-12-23T17:00:00.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.650Z",
     "titleZh": "查看我们边境死亡调查背后的数据",
@@ -2071,7 +2399,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "d92fxHLCmYiOgpRZ",
     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don't see it.",
     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
     "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body",
@@ -2079,7 +2407,7 @@
     "sourceName": "MIT Technology Review",
     "category": "ai",
     "publishedAt": "2026-12-23T17:00:00.000Z",
-    "dateKey": "2026-12-23",
+    "dateKey": "2026-12-24",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.650Z",
     "titleZh": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员并没有看到这一点。",
@@ -2088,7 +2416,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "QKbDA4WmhxsX8sVK",
     "title": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
     "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
     "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
@@ -2105,7 +2433,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cucXVhbnRh",
+    "id": "MJvJQImzvN09F5LA",
     "title": "The Year Mathematics Changed Forever",
     "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
     "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
@@ -2122,7 +2450,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "WI8GEW55yo3ZO2Rh",
     "title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
     "url": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
     "summary": "AstraZeneca will pay up to $440M to license a preclinical RNA therapy from an Israeli biotech called SpliSense.",
@@ -2139,7 +2467,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc3RhdG5l",
+    "id": "FxGnIRtfrQw98EDA",
     "title": "How health insurance decides who deserves care and coverage",
     "url": "https://www.statnews.com/2026/12/23/health-enws-how-health-insurance-systematically-fails-us/?utm_campaign=rss",
     "summary": "Alan made $100,000 a year as a truck driver before he nearly died due to a Covid-19 infection. Then, when he turned to UnitedHealth for rehab care, everything changed.",
@@ -2156,7 +2484,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "iwNLesr51OLmv84-",
     "title": "Guarding the Planet from Solar Storms",
     "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
     "summary": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be the first CubeSat t",
@@ -2173,7 +2501,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cudGVjaG5v",
+    "id": "cFP5xgc6SvYcJ0xK",
     "title": "The Download: Science's existential AI crisis and the right to know",
     "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
     "summary": "This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when m",
@@ -2190,7 +2518,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "4dJS6t0_KynNF0__",
     "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
     "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
     "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existin",
@@ -2207,7 +2535,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "rRGNwUL8vk0lPiMr",
     "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
     "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
     "summary": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
@@ -2224,7 +2552,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "mhvvPvbmsHMSO7n5",
     "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
     "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
     "summary": "An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.",
@@ -2241,7 +2569,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "8vHAhvFOMGTEj5ZO",
     "title": "Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026",
     "url": "https://www.nature.com/articles/d41586-026-03924-0",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.",
@@ -2258,7 +2586,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "ed5rCc-3AVdXSsJ0",
     "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
     "url": "https://www.nature.com/articles/s41586-026-11569-2",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics",
@@ -2275,7 +2603,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "jF1Xx55auNbGXsAu",
     "title": "Defective human somitogenesis in the absence of HOX genes",
     "url": "https://www.nature.com/articles/s41586-026-11564-7",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes",
@@ -2292,7 +2620,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "7q9QOoWo2G_sgLiS",
     "title": "Ancient teeth in southern China are from an unresolved hominin lineage",
     "url": "https://www.nature.com/articles/d41586-026-03609-8",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 years ago. The findi",
@@ -2309,7 +2637,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "dBHt9zjfxC_mISkU",
     "title": "Robotic telesurgery brings surgical expertise across continents",
     "url": "https://www.nature.com/articles/d41586-026-03946-8",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These",
@@ -2327,7 +2655,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "I9P7L8SttjZ-gZdg",
     "title": "Improving our historical record",
     "url": "https://www.nature.com/articles/d41586-026-04093-w",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.",
@@ -2344,7 +2672,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "4RbDZii74hvT6cPW",
     "title": "Climate change is causing more clouds to form at night — amplifying global warming",
     "url": "https://www.nature.com/articles/d41586-026-04180-y",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.",
@@ -2361,7 +2689,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "s2BTUaDOIvTDqhwg",
     "title": "‘Everybody could become a PI’: Google research chief on how AI is changing science",
     "url": "https://www.nature.com/articles/d41586-026-04157-x",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.",
@@ -2378,7 +2706,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "27iQViAXC_FYDezb",
     "title": "AI can use smartwatch signals to detect high blood pressure",
     "url": "https://www.nature.com/articles/d41586-026-03871-w",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03871-w An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during everyday use. The system was as accurate at detecting hypertension as were cuff-based ",
@@ -2395,7 +2723,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "LzupRYhu6-X9p5u-",
     "title": "PubPeer to pay moderators as numbers of comments climb",
     "url": "https://www.nature.com/articles/d41586-026-04105-9",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.",
@@ -2412,7 +2740,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "yotXxkeifS1cHyvP",
     "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
     "url": "https://www.nature.com/articles/d41586-026-04096-7",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.",
@@ -2429,7 +2757,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "GDPCJ9ogjy1uou02",
     "title": "An increasing number of papers are citing articles that don’t exist — and AI is to blame",
     "url": "https://www.nature.com/articles/d41586-026-03957-5",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03957-5 A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up.",
@@ -2447,7 +2775,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "Ym4DE2PEKesmbaLq",
     "title": "Toxic TDP-43 protein rewrites the Alzheimer’s script",
     "url": "https://www.nature.com/articles/d41586-026-03858-7",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.",
@@ -2465,7 +2793,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "PayLyVFxiJzrlDAB",
     "title": "Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
     "url": "https://www.nature.com/articles/s41586-026-11573-6",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics",
@@ -2482,7 +2810,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "JawKJjzoieSsSVzG",
     "title": "Lost in the machine: what AI still can’t translate",
     "url": "https://www.nature.com/articles/d41586-026-04021-y",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.",
@@ -2499,7 +2827,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "RCGNBp9ow8ye7gjQ",
     "title": "Brain cells that insulate nerves can switch into a damaging state — and back again",
     "url": "https://www.nature.com/articles/d41586-026-03943-x",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin, are involved. Signalling by proteins called fibroblast growth fac",
@@ -2516,7 +2844,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "mjGsJQGyqwhRdQ_5",
     "title": "Poor outcomes in colon cancer when tissue and cell state change together",
     "url": "https://www.nature.com/articles/d41586-026-03863-w",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03863-w Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue fragmentation being associated with poor prognosis and the emergence of",
@@ -2533,7 +2861,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cubmF0dXJl",
+    "id": "nPnoGpuu8_OEfbWY",
     "title": "Scientists keep using the wrong antibodies: three ways to fix the problem",
     "url": "https://www.nature.com/articles/d41586-026-03321-7",
     "summary": "Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7 Using reagents incorrectly wastes time and resources and can misdirect research.",
@@ -2550,7 +2878,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "LonwBebshOMc-mmh",
     "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
     "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
     "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
@@ -2568,7 +2896,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "P1mmOiNIlMoJyp6Q",
     "title": "AI’s Next New Thing Could Be an Old Idea",
     "url": "https://spectrum.ieee.org/recurrent-neural-network",
     "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 pa",
@@ -2585,7 +2913,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "dzCt42SKIep1gJOl",
     "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
     "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
     "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
@@ -2602,7 +2930,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "najI-JLeEY5F-bh9",
     "title": "This bacteria-powered computer gets more powerful as it grows",
     "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
     "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and mole",
@@ -2620,7 +2948,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "AC3-q7KMweCUNZiK",
     "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
     "url": "https://spectrum.ieee.org/career",
     "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations l",
@@ -2628,7 +2956,7 @@
     "sourceName": "IEEE Spectrum 硬核工程",
     "category": "frontier",
     "publishedAt": "2026-12-21T19:00:02.000Z",
-    "dateKey": "2026-12-21",
+    "dateKey": "2026-12-22",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:24.792Z",
     "titleZh": "IEEE 虚拟招聘会为 11,000 名工程师提供了工作机会",
@@ -2637,7 +2965,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "OikQcOJDaWAGRmHg",
     "title": "We may have spotted a cluster of the Universe's first stars",
     "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
     "summary": "The earliest stars were built with little beyond hydrogen and helium.",
@@ -2645,7 +2973,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-21T16:54:31.000Z",
-    "dateKey": "2026-12-21",
+    "dateKey": "2026-12-22",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "我们可能已经发现了宇宙第一批恒星的星团",
@@ -2654,7 +2982,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cucXVhbnRh",
+    "id": "IU8skGRm9YAi84dB",
     "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
     "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
@@ -2662,7 +2990,7 @@
     "sourceName": "Quanta 量子杂志",
     "category": "bio",
     "publishedAt": "2026-12-21T16:25:56.000Z",
-    "dateKey": "2026-12-21",
+    "dateKey": "2026-12-22",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:16.427Z",
     "titleZh": "《Quanta》：逼近 P vs NP 难题的旗舰猜想被证伪，计算机科学界震动",
@@ -2672,7 +3000,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "f20fXdVyY8ClCMnI",
     "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
     "url": "https://spectrum.ieee.org/chinese-memory-industry",
     "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory industry’s decades-lo",
@@ -2690,7 +3018,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "hTQCft22vMbETkOO",
     "title": "Companies Race to Make Their Cochlear Implants Invisible",
     "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
     "summary": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.” Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss. Microphones worn be",
@@ -2707,7 +3035,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "5dQwTKAdm1W7Q4Jb",
     "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
     "url": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
     "summary": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
@@ -2725,7 +3053,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "h7QwVCBdDAYPyvQT",
     "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
     "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
     "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
@@ -2743,7 +3071,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "4bEVoM8961vkTne_",
     "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
     "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
     "summary": "Astronomers propose that the mysterious Little Red Dots detected by James Webb may be ancient globular clusters in the making, powered by extraordinarily massive stars. This surprising connection could explain both the apparent disappearance of these enigmatic cosmic objects and the strange chemical composition of some",
@@ -2760,7 +3088,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "5rCaecrDRiptT7-K",
     "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
     "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
@@ -2777,7 +3105,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "dzJ3GnMko51hDdMo",
     "title": "Scientists discover a better way to make materials glow in the dark",
     "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
     "summary": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
@@ -2794,7 +3122,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "jytjQ_wOMoq6ijPm",
     "title": "These 3 common sleep habits may be quietly aging your brain",
     "url": "https://www.sciencedaily.com/releases/2026/12/261220024145.htm",
     "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health.",
@@ -2811,7 +3139,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "t5lEBkRftvstvjTC",
     "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
     "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
     "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
@@ -2828,7 +3156,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "RSALmwV1_CyUX2JW",
     "title": "Scientists discover a hidden weakness in “forever chemicals”",
     "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
     "summary": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
@@ -2845,7 +3173,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "xQ3z7JSMnpDt-Y-F",
     "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
     "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
     "summary": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
@@ -2862,7 +3190,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "Ni1aXRxT-S2hfG-j",
     "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
     "url": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
     "summary": "Researchers have developed an AI system that can make everyday meals healthier and more affordable by swapping just one to three ingredients. Computational tests showed that these simple changes could improve nutritional quality by 10% while reducing meal costs by up to 34%.",
@@ -2879,7 +3207,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "jznPGMDL2kNp5erC",
     "title": "AI can predict your risk of death from just one photo of your face",
     "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
     "summary": "A single facial photograph may contain hidden clues that allow artificial intelligence to predict a patient’s risk of death more accurately than conventional emergency department assessments. The breakthrough could help doctors identify dangerously ill patients who might otherwise go unnoticed while opening new possibi",
@@ -2897,7 +3225,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "0PSbmgeajvRFhsvW",
     "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
     "url": "https://spectrum.ieee.org/california-deepfake-law",
     "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one re",
@@ -2914,7 +3242,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "bCQfUmoJiv20wlRr",
     "title": "Honeybee semen contains a secret weapon against a deadly parasite",
     "url": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
     "summary": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the g",
@@ -2931,7 +3259,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "Wkqr2dHAYMMU2IvU",
     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
     "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
     "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
@@ -2939,7 +3267,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-18T23:23:02.000Z",
-    "dateKey": "2026-12-18",
+    "dateKey": "2026-12-19",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "化学家将空气中的二氧化碳转化为可回收塑料",
@@ -2948,7 +3276,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "ph6TlEZk6lkfrbLO",
     "title": "Foxfire is the key to this wooden necklace's green glow",
     "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
     "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
@@ -2956,7 +3284,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-18T19:40:03.000Z",
-    "dateKey": "2026-12-18",
+    "dateKey": "2026-12-19",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "狐火是这条木项链发出绿光的关键",
@@ -2965,7 +3293,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "2zsj3dMGEhOLlfzg",
     "title": "Powering Progress With Renewable Energy",
     "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
     "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arlington Title Electri",
@@ -2973,7 +3301,7 @@
     "sourceName": "IEEE Spectrum 硬核工程",
     "category": "frontier",
     "publishedAt": "2026-12-18T19:00:01.000Z",
-    "dateKey": "2026-12-18",
+    "dateKey": "2026-12-19",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:24.792Z",
     "titleZh": "利用可再生能源推动进步",
@@ -2982,7 +3310,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "-sSr6gbhLQbyxiBj",
     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
     "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
@@ -2990,7 +3318,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-18T17:00:22.000Z",
-    "dateKey": "2026-12-18",
+    "dateKey": "2026-12-19",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "Anthropic 砸 1 亿美元让 Claude 攻克生物学，向全球科学家悬赏",
@@ -3000,7 +3328,7 @@
     "rating": 5
   },
   {
-    "id": "aHR0cHM6Ly9hcnN0ZWNobmlj",
+    "id": "bMvXjoe7wn2Tt5QW",
     "title": "Edible \"battery noodles\" used to power implants",
     "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
     "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
@@ -3008,7 +3336,7 @@
     "sourceName": "Ars Technica 科学前沿",
     "category": "frontier",
     "publishedAt": "2026-12-18T17:00:17.000Z",
-    "dateKey": "2026-12-18",
+    "dateKey": "2026-12-19",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:15.653Z",
     "titleZh": "可以吃进肚子的“电池面条”：在消化道里给微型医疗设备供电",
@@ -3018,7 +3346,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "5t29kRVbvDs1blyD",
     "title": "Four MIT students named 2027 Marshall Scholars",
     "url": "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218",
     "summary": "Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin two years of graduate study in the UK next fall.",
@@ -3026,7 +3354,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-12-18T17:00:00.000Z",
-    "dateKey": "2026-12-18",
+    "dateKey": "2026-12-19",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "四名麻省理工学院学生被评为 2027 年马歇尔学者",
@@ -3035,7 +3363,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cucXVhbnRh",
+    "id": "chFsXhKm1nCJmydS",
     "title": "Why Does Nature Rhyme?",
     "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
     "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
@@ -3052,7 +3380,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "WLMTleILaCcqlGLD",
     "title": "Why Tonga Is Betting on Underwater Volcano Power",
     "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
     "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to something that sounds stra",
@@ -3069,7 +3397,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "PaITl84c0B_gTP4S",
     "title": "Ancient Romans may have loved this mysterious plant into extinction",
     "url": "https://www.sciencedaily.com/releases/2026/12/261213004709.htm",
     "summary": "Silphium was one of the ancient world’s most treasured plants, valued by Greeks and Romans for its purported contraceptive properties, medicinal uses, and distinctive flavor. The elusive herb resisted cultivation and eventually disappeared, possibly because of excessive demand, environmental changes, and overgrazing. A",
@@ -3086,7 +3414,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "tJdreXHYWmt-rk99",
     "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
     "url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
     "summary": "Findings pave way to clinical testing of a potential treatment for Phelan-McDermid syndrome, a rare condition that can cause intellectual disability and significant behavioral challenges.",
@@ -3094,7 +3422,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-12-17T21:55:00.000Z",
-    "dateKey": "2026-12-17",
+    "dateKey": "2026-12-18",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "麻省理工学院神经科学家开发的基因疗法有望治疗罕见的神经发育障碍",
@@ -3103,7 +3431,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "r3lMv8gsGCjf6K1B",
     "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
     "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
     "summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
@@ -3120,7 +3448,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "pZ5Ii0V1rUmOA-Wt",
     "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
     "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
     "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth ",
@@ -3137,7 +3465,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "XqzvOAGZfQC2C2HN",
     "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
     "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
     "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Challenge , which debut",
@@ -3145,7 +3473,7 @@
     "sourceName": "IEEE Spectrum 硬核工程",
     "category": "frontier",
     "publishedAt": "2026-12-16T19:00:01.000Z",
-    "dateKey": "2026-12-16",
+    "dateKey": "2026-12-17",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:24.792Z",
     "titleZh": "庆祝 IEEE 未来技术探索者挑战赛冠军",
@@ -3154,7 +3482,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cucXVhbnRh",
+    "id": "DHm4gRNj8w2JLlzc",
     "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
     "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
     "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
@@ -3171,7 +3499,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9zcGVjdHJ1bS5p",
+    "id": "i6njWCwTuBkOBFfs",
     "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
     "url": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
     "summary": "This article is brought to you by TARSBOT . For the past few years, embodied AI has often been discussed through high-profile demonstrations: humanoid robots performing on the stage, dexterous hands manipulating objects, or an embodied AI model learning household tasks. However, a more consequential transition is now u",
@@ -3188,7 +3516,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "P-C5ZV0EbxQ5KO3S",
     "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
     "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
     "summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic",
@@ -3205,7 +3533,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cucXVhbnRh",
+    "id": "i-_voan_303hhB7M",
     "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
     "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
     "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
@@ -3222,7 +3550,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "p5dH55r44QCLk9EX",
     "title": "A popular superfood could help fight vitamin B12 deficiency",
     "url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
     "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
@@ -3239,7 +3567,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "SvMTiXCpsVwOwzlE",
     "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
     "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
     "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
@@ -3247,7 +3575,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-12-09T16:25:00.000Z",
-    "dateKey": "2026-12-09",
+    "dateKey": "2026-12-10",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "MIT 黑科技：不用抽血，AI 听着睡眠呼吸就能知道你有没有吃药",
@@ -3257,7 +3585,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "aI9Cob9CVyNYr897",
     "title": "Four tiny molecular changes reveal a new way to rewire living cells",
     "url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
     "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
@@ -3274,7 +3602,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "ya9dNxEaQC5OeSIY",
     "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
     "url": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207",
     "summary": "Three START.nano startups awarded nanoBucks — funds that can be used at MIT.nano’s facilities — supported by Stata Capital Partners, a venture fund founded by Ray Stata ’57, SM ’58.",
@@ -3282,7 +3610,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-12-07T21:25:00.000Z",
-    "dateKey": "2026-12-07",
+    "dateKey": "2026-12-08",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "量子计算初创公司 AnharmoniQ 赢得 2026 年 PITCH.nano 竞赛",
@@ -3291,7 +3619,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "ByYANb1IqXq7fWg5",
     "title": "One of the world’s largest insects is making an incredible comeback",
     "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
     "summary": "Once driven to the brink of extinction, one of the world’s heaviest insects is making a remarkable recovery in New Zealand. Conservationists have released more than 11,000 giant wētā into the wild, establishing new populations and offering hope for other endangered insects.",
@@ -3299,7 +3627,7 @@
     "sourceName": "ScienceDaily 生物与基因",
     "category": "bio",
     "publishedAt": "2026-12-04T22:35:33.000Z",
-    "dateKey": "2026-12-04",
+    "dateKey": "2026-12-05",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:16.389Z",
     "titleZh": "世界上最大的昆虫之一正在令人难以置信地卷土重来",
@@ -3308,7 +3636,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "EtVefpMaHzlpMbtg",
     "title": "Could AI be used to predict pregnancy complications?",
     "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
     "summary": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
@@ -3316,7 +3644,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-12-03T22:00:00.000Z",
-    "dateKey": "2026-12-03",
+    "dateKey": "2026-12-04",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "人工智能可以用来预测妊娠并发症吗？",
@@ -3325,7 +3653,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "UyrD7Moj3C0b3H6r",
     "title": "Exploring the “quality of life” factor in drug development",
     "url": "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203",
     "summary": "HASTS doctoral student Thea Applebaum Licht researches the institutional, financial, and societal forces shaping the pharmaceutical industry.",
@@ -3342,7 +3670,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "o73agn-izEA4Qlpd",
     "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
     "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
     "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their",
@@ -3359,7 +3687,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "50nhOdmiHRr0ETuP",
     "title": "An unexpected player in the response to low oxygen",
     "url": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
     "summary": "To cope with low levels of oxygen, cells call on a quality-control system for RNA, new research finds.",
@@ -3367,7 +3695,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-12-01T21:00:00.000Z",
-    "dateKey": "2026-12-01",
+    "dateKey": "2026-12-02",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "低氧反应中的意外参与者",
@@ -3376,7 +3704,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "WakpT0el7CwioPAn",
     "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
     "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
     "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex l",
@@ -3393,7 +3721,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "JWaZgfKR2ZW9fKEw",
     "title": "Engineering antibiotics could expand the pool of new drug candidates",
     "url": "https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127",
     "summary": "MIT researchers have found a way to make existing drug compounds safer for human cells, potentially making it easier to develop new antibiotics.",
@@ -3410,7 +3738,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "OlyRZuFuJ_Ney3yq",
     "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
     "url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
     "summary": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises questions about how historical biases have shaped our understand",
@@ -3427,7 +3755,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "Ct-b_48Epks5kv0_",
     "title": "Mysterious new viruses reveal a missing link in evolution",
     "url": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
     "summary": "Scientists have discovered previously unknown viruses that could help explain how some of life’s earliest biological structures evolved. The surprising findings challenge a longstanding evolutionary theory and suggest that viruses may have hidden capabilities far beyond simply infecting cells.",
@@ -3444,7 +3772,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "SthqH9fGo_PrZRDE",
     "title": "This tiny spider named after Stephen Colbert has a genome 50% larger than a human’s",
     "url": "https://www.sciencedaily.com/releases/2026/11/261122060343.htm",
     "summary": "A tiny California trapdoor spider named after Stephen Colbert has a genome roughly 50% larger than a human's, despite being only about the size of a quarter. Scientists discovered that its enormous genome contains 4.6 billion DNA base pairs and 52 chromosomes, revealing surprising clues about spider evolution.",
@@ -3461,7 +3789,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "l-0-yHBerMpN28To",
     "title": "DNA’s secret sunscreen may have helped life survive on early Earth",
     "url": "https://www.sciencedaily.com/releases/2026/11/261121221128.htm",
     "summary": "Scientists have uncovered a surprising reason why early life may have survived Earth's intense ultraviolet radiation: a key component of DNA appears to turn potentially destructive damage into something easier to repair. The discovery could help solve a decades-old evolutionary mystery and reveal how life endured the h",
@@ -3478,7 +3806,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly93d3cuc2NpZW5j",
+    "id": "dzOFhYcIuLH6GRMl",
     "title": "A 50-year-old theory about evolution may have been wrong all along",
     "url": "https://www.sciencedaily.com/releases/2026/11/261119194538.htm",
     "summary": "A decades-old theory suggesting that evolution protects its most important genes from mutations has been dealt a major blow. An extensive new analysis of mutations in bacteria and yeast found no evidence that essential genes mutate less frequently than other genes. Researchers say earlier studies may have been misled b",
@@ -3496,7 +3824,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "-6580MqTMbT5vwm0",
     "title": "Waves that clear waste from the brain during sleep are impaired in older adults",
     "url": "https://news.mit.edu/2026/waste-clearing-waves-in-brain-during-sleep-are-impaired-in-older-adults-1113",
     "summary": "Researchers now hope to investigate whether increasing the flow of cerebrospinal fluid during sleep could improve brain health.",
@@ -3513,7 +3841,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "mBxR-iDEwlKuPa08",
     "title": "Regina Barzilay and Jim Collins win Pritzker Prize for AI and Science Research Excellence for work in AI-enabled antibiotic discovery",
     "url": "https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102",
     "summary": "The MIT professors collaborated to identify the first AI-discovered antibiotic, a scientific breakthrough that is widely recognized as a milestone in AI-driven drug discovery.",
@@ -3530,7 +3858,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "nfFnc1JsQJTbhg8P",
     "title": "Seven MIT affiliates elected to the National Academy of Medicine for 2026",
     "url": "https://news.mit.edu/2026/mit-affiliates-elected-national-academy-medicine-1028",
     "summary": "Professor Michael Yaffe and six MIT alumni are honored for their outstanding professional achievement and commitment to service.",
@@ -3538,7 +3866,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-10-28T18:55:00.000Z",
-    "dateKey": "2026-10-28",
+    "dateKey": "2026-10-29",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "麻省理工学院七名附属机构当选 2026 年美国国家医学院院士",
@@ -3547,7 +3875,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "ggh2x_PLCWPd3HjI",
     "title": "Why teaching AI about symmetry could make prenatal diagnosis more reliable",
     "url": "https://news.mit.edu/2026/teaching-ai-about-symmetry-could-make-prenatal-diagnosis-more-reliable-1019",
     "summary": "A model developed by researchers at MIT and Boston Children's Hospital adjusts scans on the fly to track fetal movement, potentially sparing families repeat hospital visits.",
@@ -3555,7 +3883,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-10-19T18:20:00.000Z",
-    "dateKey": "2026-10-19",
+    "dateKey": "2026-10-20",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "为什么向人工智能教授对称性可以使产前诊断更加可靠",
@@ -3564,7 +3892,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "OKElpslb8zSYrKFP",
     "title": "AI model decodes the language cells use to communicate",
     "url": "https://news.mit.edu/2026/ai-model-decodes-language-cells-use-communicate-1015",
     "summary": "A new computational approach reveals how cells communicate to assemble into tissues. This could accelerate stem cell engineering, improve disease models, and inform therapies.",
@@ -3572,7 +3900,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-10-15T20:50:00.000Z",
-    "dateKey": "2026-10-15",
+    "dateKey": "2026-10-16",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "MIT 新 AI 模型破译细胞“加密语言”，看懂细胞如何沟通组装器官",
@@ -3582,7 +3910,7 @@
     "rating": 4
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "CNG7cERiTus9TkSj",
     "title": "How artificial neural networks build their own learning machinery",
     "url": "https://news.mit.edu/2026/how-artificial-neural-networks-build-their-own-learning-machinery-1013",
     "summary": "Machine-learning networks can learn without detailed instructions from a designer. Those that do may offer insight into how the brain reorganizes itself during learning.",
@@ -3590,7 +3918,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-10-13T21:00:00.000Z",
-    "dateKey": "2026-10-13",
+    "dateKey": "2026-10-14",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "人工神经网络如何构建自己的学习机器",
@@ -3599,7 +3927,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "sSer4rvrSREDuG-S",
     "title": "MIT students gain a humanist lens on technical innovation in Tulsa, Oklahoma",
     "url": "https://news.mit.edu/2026/mit-students-gain-humanist-lens-technical-innovation-tulsa-oklahoma-0925",
     "summary": "The PKG Center for Social Impact expands Code.Tulsa experiential learning program.",
@@ -3607,7 +3935,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-09-25T20:15:00.000Z",
-    "dateKey": "2026-09-25",
+    "dateKey": "2026-09-26",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "麻省理工学院的学生从俄克拉荷马州塔尔萨的人文主义视角审视技术创新",
@@ -3616,7 +3944,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "BOMV691X8LE-NdT2",
     "title": "Poitras Center to fuel early careers of 50 young scientists dedicated to psychiatric disorders research",
     "url": "https://news.mit.edu/2026/poitras-center-to-fuel-early-careers-50-young-scientists-psychiatric-disorders-research-0922",
     "summary": "Patricia and James Poitras ’63 provide fellowships for graduate students and postdocs who will shape the future of mental health research.",
@@ -3624,7 +3952,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-09-22T19:00:00.000Z",
-    "dateKey": "2026-09-22",
+    "dateKey": "2026-09-23",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "Poitras 中心将为 50 名致力于精神疾病研究的年轻科学家的早期职业生涯提供支持",
@@ -3633,7 +3961,7 @@
     "keep": false
   },
   {
-    "id": "aHR0cHM6Ly9uZXdzLm1pdC5l",
+    "id": "_xGog1XSV0gYPQss",
     "title": "A new understanding of how enzymes influence bacterial protein production",
     "url": "https://news.mit.edu/2026/how-enzymes-influence-bacterial-protein-production-0918",
     "summary": "Novel research expands scientific understanding of how RNA shapes the reading of genetic information.",
@@ -3641,7 +3969,7 @@
     "sourceName": "MIT 生命科学与健康",
     "category": "med",
     "publishedAt": "2026-09-18T16:20:00.000Z",
-    "dateKey": "2026-09-18",
+    "dateKey": "2026-09-19",
     "saved": false,
     "fetchedAt": "2026-12-30T07:54:19.239Z",
     "titleZh": "对酶如何影响细菌蛋白质生产的新认识",
