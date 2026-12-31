@@ -1,18 +1,13 @@
 {
-  "lastFetchAt": "2026-12-30T08:43:23.672Z",
+  "lastFetchAt": "2026-12-31T01:32:38.930Z",
   "isFetching": false,
-  "added": 0,
-  "total": 193,
+  "added": 19,
+  "total": 212,
   "sourceStatus": {
     "mit-ai": {
       "ok": true,
       "count": 10,
       "name": "MIT Technology Review"
-    },
-    "arxiv-ai": {
-      "ok": true,
-      "count": 18,
-      "name": "arXiv AI 前沿论文"
     },
     "tc-ai": {
       "ok": true,
@@ -24,20 +19,35 @@
       "count": 18,
       "name": "STAT News 顶级医药"
     },
-    "nature": {
-      "ok": true,
-      "count": 18,
-      "name": "Nature 自然期刊"
-    },
     "ars-sci": {
       "ok": true,
       "count": 18,
       "name": "Ars Technica 科学前沿"
     },
+    "arxiv-ai": {
+      "ok": true,
+      "count": 18,
+      "name": "arXiv AI 前沿论文"
+    },
+    "mit-health": {
+      "ok": true,
+      "count": 18,
+      "name": "MIT 生命科学与健康"
+    },
+    "nature": {
+      "ok": true,
+      "count": 18,
+      "name": "Nature 自然期刊"
+    },
     "quanta": {
       "ok": true,
       "count": 5,
       "name": "Quanta 量子杂志"
+    },
+    "sd-med": {
+      "ok": true,
+      "count": 18,
+      "name": "ScienceDaily 医学突破"
     },
     "sd-bio": {
       "ok": true,
@@ -53,16 +63,6 @@
       "ok": true,
       "count": 18,
       "name": "ScienceDaily 前沿科技"
-    },
-    "sd-med": {
-      "ok": true,
-      "count": 18,
-      "name": "ScienceDaily 医学突破"
-    },
-    "mit-health": {
-      "ok": true,
-      "count": 18,
-      "name": "MIT 生命科学与健康"
     }
   }
 }
