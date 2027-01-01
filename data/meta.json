@@ -1,18 +1,13 @@
 {
-  "lastFetchAt": "2026-12-31T03:13:32.604Z",
+  "lastFetchAt": "2027-01-01T01:44:11.969Z",
   "isFetching": false,
-  "added": 18,
-  "total": 230,
+  "added": 32,
+  "total": 262,
   "sourceStatus": {
-    "ieee": {
+    "tc-ai": {
       "ok": true,
       "count": 18,
-      "name": "IEEE Spectrum 硬核工程"
-    },
-    "statnews": {
-      "ok": true,
-      "count": 18,
-      "name": "STAT News 顶级医药"
+      "name": "TechCrunch AI"
     },
     "mit-ai": {
       "ok": true,
@@ -24,30 +19,25 @@
       "count": 18,
       "name": "arXiv AI 前沿论文"
     },
-    "tc-ai": {
-      "ok": true,
-      "count": 18,
-      "name": "TechCrunch AI"
-    },
     "ars-sci": {
       "ok": true,
       "count": 18,
       "name": "Ars Technica 科学前沿"
     },
-    "sd-tech": {
+    "statnews": {
       "ok": true,
       "count": 18,
-      "name": "ScienceDaily 前沿科技"
-    },
-    "nature": {
-      "ok": true,
-      "count": 18,
-      "name": "Nature 自然期刊"
+      "name": "STAT News 顶级医药"
     },
     "sd-med": {
       "ok": true,
       "count": 18,
       "name": "ScienceDaily 医学突破"
+    },
+    "sd-tech": {
+      "ok": true,
+      "count": 18,
+      "name": "ScienceDaily 前沿科技"
     },
     "sd-bio": {
       "ok": true,
@@ -63,6 +53,16 @@
       "ok": true,
       "count": 5,
       "name": "Quanta 量子杂志"
+    },
+    "ieee": {
+      "ok": true,
+      "count": 18,
+      "name": "IEEE Spectrum 硬核工程"
+    },
+    "nature": {
+      "ok": true,
+      "count": 18,
+      "name": "Nature 自然期刊"
     }
   }
 }
